@@ -1,0 +1,29 @@
+{
+  "name": "strapi-plugin-audit-log",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Strapi plugin for audit logging (Scaler Assignment)",
+  "strapi": {
+    "name": "audit-log",
+    "displayName": "Audit Log",
+    "description": "Audit Log plugin",
+    "kind": "plugin"
+  },
+  "exports": {
+    "./strapi-server": {
+      "types": "./server/index.d.ts",
+      "source": "./server/index.js",
+      "import": "./server/index.js",
+      "require": "./server/index.js",
+      "default": "./server/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "server"
+  ],
+  "peerDependencies": {
+    "@strapi/strapi": "^5.0.0 || ^4.0.0"
+  },
+  "license": "MIT"
+}

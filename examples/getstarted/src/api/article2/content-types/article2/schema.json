@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "article2s",
+  "info": {
+    "singularName": "article2",
+    "pluralName": "article2s",
+    "displayName": "Article2"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "blocks"
+    }
+  }
+}

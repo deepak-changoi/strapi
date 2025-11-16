@@ -9687,6 +9687,36 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@strapi/example-getstarted@workspace:examples/getstarted":
+  version: 0.0.0-use.local
+  resolution: "@strapi/example-getstarted@workspace:examples/getstarted"
+  dependencies:
+    "@strapi/blocks-react-renderer": "npm:1.0.2"
+    "@strapi/icons": "npm:2.0.0-rc.30"
+    "@strapi/plugin-color-picker": "workspace:*"
+    "@strapi/plugin-documentation": "workspace:*"
+    "@strapi/plugin-graphql": "workspace:*"
+    "@strapi/plugin-sentry": "workspace:*"
+    "@strapi/plugin-users-permissions": "workspace:*"
+    "@strapi/provider-email-mailgun": "workspace:*"
+    "@strapi/provider-upload-aws-s3": "workspace:*"
+    "@strapi/provider-upload-cloudinary": "workspace:*"
+    "@strapi/strapi": "workspace:*"
+    better-sqlite3: "npm:12.4.1"
+    lodash: "npm:4.17.21"
+    mysql2: "npm:3.9.8"
+    passport-google-oauth2: "npm:0.2.0"
+    pg: "npm:8.11.1"
+    react: "npm:18.3.1"
+    react-dom: "npm:18.3.1"
+    react-intl: "npm:6.6.2"
+    react-router-dom: "npm:6.22.3"
+    strapi-plugin-audit-log: "workspace:*"
+    strapi-plugin-workspace-plugin: "workspace:*"
+    styled-components: "npm:6.1.8"
+  languageName: unknown
+  linkType: soft
+
 "@strapi/generators@npm:5.31.0, @strapi/generators@workspace:packages/generators/generators":
   version: 0.0.0-use.local
   resolution: "@strapi/generators@workspace:packages/generators/generators"
@@ -19973,35 +20003,6 @@ __metadata:
   checksum: 10c0/c13f8530ecf16fc509f3fa5cd8dd2129ffa5d0c7ccdf5728b6022d52954c2d24be3706b4cdf15333eec52f1fbb43feb70a01dabc639d1d10071e371da8aaa52f
   languageName: node
   linkType: hard
-
-"getstarted@workspace:examples/getstarted":
-  version: 0.0.0-use.local
-  resolution: "getstarted@workspace:examples/getstarted"
-  dependencies:
-    "@strapi/blocks-react-renderer": "npm:1.0.2"
-    "@strapi/icons": "npm:2.0.0-rc.30"
-    "@strapi/plugin-color-picker": "workspace:*"
-    "@strapi/plugin-documentation": "workspace:*"
-    "@strapi/plugin-graphql": "workspace:*"
-    "@strapi/plugin-sentry": "workspace:*"
-    "@strapi/plugin-users-permissions": "workspace:*"
-    "@strapi/provider-email-mailgun": "workspace:*"
-    "@strapi/provider-upload-aws-s3": "workspace:*"
-    "@strapi/provider-upload-cloudinary": "workspace:*"
-    "@strapi/strapi": "workspace:*"
-    better-sqlite3: "npm:12.4.1"
-    lodash: "npm:4.17.21"
-    mysql2: "npm:3.9.8"
-    passport-google-oauth2: "npm:0.2.0"
-    pg: "npm:8.11.1"
-    react: "npm:18.3.1"
-    react-dom: "npm:18.3.1"
-    react-intl: "npm:6.6.2"
-    react-router-dom: "npm:6.22.3"
-    strapi-plugin-workspace-plugin: "workspace:*"
-    styled-components: "npm:6.1.8"
-  languageName: unknown
-  linkType: soft
 
 "git-hooks-list@npm:^3.0.0":
   version: 3.1.0
@@ -30865,6 +30866,14 @@ __metadata:
   checksum: 10c0/c4158d6188aac510d9e92925b58709207bd94699e9c31186a040c80932a687f84a51356b5895e6dc72710aad83addb9411c22171832c9ae0e6e11b7d61b0dfb9
   languageName: node
   linkType: hard
+
+"strapi-plugin-audit-log@workspace:*, strapi-plugin-audit-log@workspace:packages/plugins/audit-log":
+  version: 0.0.0-use.local
+  resolution: "strapi-plugin-audit-log@workspace:packages/plugins/audit-log"
+  peerDependencies:
+    "@strapi/strapi": ^5.0.0 || ^4.0.0
+  languageName: unknown
+  linkType: soft
 
 "strapi-plugin-local-plugin@workspace:examples/getstarted/src/plugins/local-plugin":
   version: 0.0.0-use.local
